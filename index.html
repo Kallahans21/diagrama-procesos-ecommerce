@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Diagrama de Procesos - eCommerce Zapatería</title>
+
+  <style>
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+    }
+
+    body{
+      font-family: Arial, sans-serif;
+      background:#eef2f7;
+      padding:40px;
+      color:#1f2937;
+    }
+
+    .container{
+      max-width:1400px;
+      margin:auto;
+      background:white;
+      border-radius:24px;
+      padding:40px;
+      box-shadow:0 10px 30px rgba(0,0,0,0.10);
+    }
+
+    h1{
+      text-align:center;
+      margin-bottom:10px;
+      color:#111827;
+      font-size:34px;
+    }
+
+    .subtitle{
+      text-align:center;
+      margin-bottom:40px;
+      color:#6b7280;
+      font-size:16px;
+    }
+
+    .flow{
+      display:flex;
+      flex-direction:column;
+      align-items:center;
+      gap:20px;
+    }
+
+    .main-box{
+      width:75%;
+      background:#eef2ff;
+      border-left:8px solid #4f46e5;
+      padding:20px;
+      border-radius:18px;
+      text-align:center;
+      box-shadow:0 4px 10px rgba(0,0,0,0.08);
+    }
+
+    .main-box h2{
+      color:#312e81;
+      margin-bottom:8px;
+      font-size:22px;
+    }
+
+    .main-box p{
+      line-height:1.6;
+      font-size:15px;
+      color:#374151;
+    }
+
+    .arrow{
+      font-size:30px;
+      color:#4f46e5;
+      font-weight:bold;
+    }
+
+    .branch-container{
+      width:100%;
+      display:grid;
+      grid-template-columns:repeat(3,1fr);
+      gap:20px;
+    }
+
+    .branch{
+      background:#f9fafb;
+      border-radius:18px;
+      padding:20px;
+      box-shadow:0 4px 10px rgba(0,0,0,0.06);
+      border-top:7px solid #16a34a;
+    }
+
+    .branch h3{
+      color:#166534;
+      margin-bottom:12px;
+      text-align:center;
+      font-size:20px;
+    }
+
+    .sub-box{
+      background:white;
+      border-radius:14px;
+      padding:14px;
+      margin-top:12px;
+      border-left:5px solid #22c55e;
+    }
+
+    .sub-box strong{
+      color:#111827;
+    }
+
+    .sub-box p{
+      margin-top:6px;
+      font-size:14px;
+      line-height:1.5;
+      color:#374151;
+    }
+
+    .final-box{
+      width:80%;
+      background:#fff7ed;
+      border-left:8px solid #f97316;
+      padding:24px;
+      border-radius:18px;
+      text-align:center;
+      box-shadow:0 4px 10px rgba(0,0,0,0.08);
+    }
+
+    .final-box h2{
+      color:#9a3412;
+      margin-bottom:10px;
+    }
+
+    .note{
+      margin-top:40px;
+      background:#f8fafc;
+      padding:22px;
+      border-radius:18px;
+      border:1px solid #dbe4ee;
+      line-height:1.7;
+      color:#374151;
+    }
+
+    ul{
+      margin-top:8px;
+      margin-left:18px;
+    }
+
+    li{
+      margin-bottom:6px;
+      font-size:14px;
+    }
+
+  </style>
+</head>
+
+<body>
+
+<div class="container">
+
+  <h1>Diagrama General de Procesos del Proyecto</h1>
+
+  <div class="subtitle">
+    Sistema eCommerce para venta de zapatos streetwear
+  </div>
+
+  <div class="flow">
+
+    <div class="main-box">
+      <h2>Inicio del Proyecto</h2>
+      <p>
+        Se identifica la necesidad de desarrollar una plataforma eCommerce para la venta
+        de zapatos streetwear, buscando mejorar el control de inventario, ventas y experiencia del cliente.
+      </p>
+    </div>
+
+    <div class="arrow">↓</div>
+
+    <div class="main-box">
+      <h2>Levantamiento y análisis de requerimientos</h2>
+      <p>
+        El equipo identifica las necesidades principales del sistema y define las funcionalidades
+        que tendrá la plataforma.
+      </p>
+    </div>
+
+    <div class="arrow">↓</div>
+
+    <div class="branch-container">
+
+      <!-- RAMA 1 -->
+      <div class="branch">
+
+        <h3>Análisis y Diseño</h3>
+
+        <div class="sub-box">
+          <strong>Historias de usuario</strong>
+          <p>
+            Se crean historias de usuario para registrar necesidades del cliente y funcionalidades del sistema.
+          </p>
+        </div>
+
+        <div class="sub-box">
+          <strong>Diagramas UML</strong>
+          <p>
+            Se elaboran diagramas de casos de uso, flujo y estructura del sistema.
+          </p>
+        </div>
+
+        <div class="sub-box">
+          <strong>Diseño de base de datos</strong>
+          <p>
+            Se definen tablas relacionadas con usuarios, productos, compras e inventario.
+          </p>
+        </div>
+
+      </div>
+
+      <!-- RAMA 2 -->
+      <div class="branch">
+
+        <h3>Gestión Scrum</h3>
+
+        <div class="sub-box">
+          <strong>Product Backlog</strong>
+          <p>
+            Se organizan las funcionalidades del sistema según prioridad e importancia.
+          </p>
+        </div>
+
+        <div class="sub-box">
+          <strong>Planificación de Sprints</strong>
+          <p>
+            El trabajo se divide en ciclos cortos para facilitar el desarrollo incremental.
+          </p>
+        </div>
+
+        <div class="sub-box">
+          <strong>Daily Scrum</strong>
+          <p>
+            El equipo revisa avances, dificultades y tareas pendientes del proyecto.
+          </p>
+        </div>
+
+      </div>
+
+      <!-- RAMA 3 -->
+      <div class="branch">
+
+        <h3>Gestión de Configuración</h3>
+
+        <div class="sub-box">
+          <strong>Control de versiones</strong>
+          <p>
+            Se utilizan Git y GitHub para controlar cambios y versiones del sistema.
+          </p>
+        </div>
+
+        <div class="sub-box">
+          <strong>Registro de cambios</strong>
+          <p>
+            Todas las modificaciones realizadas en el proyecto quedan documentadas.
+          </p>
+        </div>
+
+        <div class="sub-box">
+          <strong>Línea base</strong>
+          <p>
+            Se establecen versiones estables del sistema para continuar el desarrollo.
+          </p>
+        </div>
+
+      </div>
+
+    </div>
+
+    <div class="arrow">↓</div>
+
+    <div class="main-box">
+      <h2>Desarrollo de funcionalidades</h2>
+
+      <p>
+        El equipo desarrolla los módulos principales del sistema eCommerce de manera incremental.
+      </p>
+
+      <ul>
+        <li>Registro de usuarios</li>
+        <li>Inicio de sesión</li>
+        <li>Catálogo de productos</li>
+        <li>Gestión de inventario</li>
+        <li>Carrito de compras</li>
+        <li>Registro de ventas</li>
+        <li>Generación de reportes</li>
+      </ul>
+    </div>
+
+    <div class="arrow">↓</div>
+
+    <div class="branch-container">
+
+      <!-- QA -->
+      <div class="branch">
+
+        <h3>Pruebas y QA</h3>
+
+        <div class="sub-box">
+          <strong>Pruebas funcionales</strong>
+          <p>
+            Se valida que cada módulo funcione correctamente.
+          </p>
+        </div>
+
+        <div class="sub-box">
+          <strong>Registro de incidencias</strong>
+          <p>
+            Los errores encontrados son documentados para su corrección.
+          </p>
+        </div>
+
+      </div>
+
+      <!-- ERRORES -->
+      <div class="branch">
+
+        <h3>Corrección y mejoras</h3>
+
+        <div class="sub-box">
+          <strong>Optimización del sistema</strong>
+          <p>
+            Se realizan mejoras en rendimiento y funcionamiento.
+          </p>
+        </div>
+
+        <div class="sub-box">
+          <strong>Corrección de errores</strong>
+          <p>
+            Se solucionan fallos detectados durante las pruebas.
+          </p>
+        </div>
+
+      </div>
+
+      <!-- DOCUMENTACION -->
+      <div class="branch">
+
+        <h3>Documentación</h3>
+
+        <div class="sub-box">
+          <strong>Documentación técnica</strong>
+          <p>
+            Se registran diagramas, procedimientos y estructura del sistema.
+          </p>
+        </div>
+
+        <div class="sub-box">
+          <strong>Documentación funcional</strong>
+          <p>
+            Se documenta el funcionamiento de módulos y procesos del sistema.
+          </p>
+        </div>
+
+      </div>
+
+    </div>
+
+    <div class="arrow">↓</div>
+
+    <div class="final-box">
+
+      <h2>Implementación y cierre del proyecto</h2>
+
+      <p>
+        Finalmente, el sistema es preparado para su entrega, verificando que todas las
+        funcionalidades trabajen correctamente y que la documentación del proyecto se encuentre completa.
+      </p>
+
+    </div>
+
+  </div>
+
+  <div class="note">
+    <strong>Descripción general de nuestro diagrama:</strong>
+    El diagrama representa el flujo general de procesos utilizados durante el desarrollo
+    del sistema eCommerce para venta de zapatos streetwear. Se muestran las principales
+    áreas involucradas dentro del proyecto, incluyendo análisis, planificación, Scrum,
+    gestión de configuración, desarrollo, pruebas, documentación e implementación del sistema.
+  </div>
+
+</div>
+
+</body>
+</html>
